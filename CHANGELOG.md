@@ -1,5 +1,13 @@
 # Jurnal de modificări — Eclipsa-2027
 
+## 2.5.0 — 2026-11-29
+
+- Nou: **modul „ziua eclipsei”** (butonul din secțiunea de numărătoare inversă): ecran mare, negru, cu faza și cronometrul; **cronometru sonor** (opțional, implicit oprit) cu tonuri la 60, 30, 10 s și în ultimele 5 s înainte de C2 și de C3, peste alarmele de contact existente; **anunțuri vorbite** (opțional, sinteza vocală a dispozitivului, dacă există); ecranul e ținut aprins prin Screen Wake Lock când browserul îl oferă (mesaj onest când nu); Escape/închidere, capcană de focus. Fără rețea; folosește ceasul dispozitivului și are aceleași limite ca alarma (pagină deschisă, prim-plan).
+- Nou: **fișă pentru școli „camera obscura”** (și fără loc ales): materiale, pași, întrebări, avertisment ISO 12312-2, calculator al diametrului imaginii Soarelui (L × tan(diametrul aparent din efemeridele aplicației)), obscurarea prevăzută la locul ales, **tipărire** (copie locală a fișei, restul paginii ascuns la tipărire).
+- Texte noi în toate cele 8 limbi (fr/it/es/pt/de/hu: asistate de IA, neverificate nativ).
+- Validare: `tests/referinte-publice.test.mjs` compară calculul cu valori publice (EclipseWise/NASA și tabelul Wikipedia pentru 5 orașe); erorile observate (2–11 s pe contacte) sunt în `docs/VALIDARE-REFERINTE.md`. Constatare: tabelul public dă Tangerul la UTC+1, dar din 20.09.2026 Marocul e la UTC; aplicația e corectă.
+- Corectat: inconsecvența dintre versiunea afișată (2.4.3 · 2026-11-20) și metadate (2026-11-22), care făcea un test din `fff-r8` să pice încă de la început; acum toate trei spun 2.5.0 · 2026-11-29. CSP: hash-ul scriptului `ecl27-ui` și `data-fff-hash` recalculate.
+
 ## 2.4.3 — 2026-11-20
 
 - Metadate: numele aplicației din `app.json` și din `fff-info` era un fragment de cod (un `<title>` dintr-un șablon al scriptului, luat în locul titlului paginii); acum este titlul real (constatat la scanarea tuturor fișierelor app.json din depozite, 19 noiembrie 2026; kit fff 1.8.1 corectează citirea titlului)

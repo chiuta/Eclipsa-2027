@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.4.1 (anterior: v2.3.9) · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.5.0 (anterior: v2.4.3) · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabil · **Offline:** complet (harta, calculele, animația și alarma nu cer rețea; legătura către Bolta cere internet doar la clic)
 
@@ -11,6 +11,8 @@ Limbile interfeței: **Română, English, Français, Italiano, Español, Portugu
 Hartă interactivă, într-un singur fișier HTML, a benzii de totalitate (Spania de sud, Africa de Nord, Peninsula Arabică), cu durate și acoperirea parțială pe orașe.
 
 **Live:** https://chiuta.github.io/Eclipsa-2027/
+
+**Nou în 2.5.0:** (1) **modul „ziua eclipsei”** (ecran mare cu faza și numărătoarea; cronometru sonor opțional cu tonuri la 60, 30, 10 s și în ultimele 5 s înainte de C2 și C3; anunțuri vorbite opționale cu sinteza vocală a dispozitivului; ecranul rămâne aprins prin Screen Wake Lock, unde există; implicit oprit, offline, cu aceleași limite ca alarma); (2) **fișă pentru școli „camera obscura”** (materiale, pași, întrebări, avertisment ISO 12312-2, calculator al mărimii imaginii Soarelui, obscurarea prevăzută, tipărire); (3) **validare față de valori publice de referință**, cu erorile observate (2–11 s pe contactele locale) documentate în [docs/VALIDARE-REFERINTE.md](docs/VALIDARE-REFERINTE.md). Textele noi există în toate cele 8 limbi (fr/it/es/pt/de/hu: asistate de IA, neverificate nativ).
 
 **Nou în 2.2.0:** butonul **„Umbra pe hartă”** rulează un film de 30 s (≈ 3 h 23 min reale) cu umbra totală a Lunii care traversează harta Leaflet: centrul și un contur de 72 de puncte, calculate în aplicație din elementele Besselian pe elipsoidul WGS84 (fără relief; fără penumbră). Pornește doar la clic, cu pauză/redare, cursor (tastatură) pentru ora UTC și buton de închidere; limitele sunt scrise în pagină. Testat față de linia centrală a kitului (≤ 1 km) și lățimea benzii.
 

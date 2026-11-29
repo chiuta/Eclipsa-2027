@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.4.1 (previous: v2.3.9) · **Last updated:** 2026-11-22
+**Version:** 2.5.0 (previous: v2.4.3) · **Last updated:** 2026-11-29
 
 **Status:** stable · **Offline:** complete (the map, calculations, animation and alarm need no network; the link to Bolta needs internet only when you click it)
 
@@ -11,6 +11,8 @@ Interface languages: **Română, English, Français, Italiano, Español, Portugu
 An interactive map, in a single HTML file, of the band of totality (southern Spain, North Africa, the Arabian Peninsula), with durations and partial coverage for cities.
 
 **Live app:** https://chiuta.github.io/Eclipsa-2027/
+
+**New in 2.5.0:** (1) an **“Eclipse day” mode** (big black screen with phase and countdown; optional audible timer with tones at 60, 30, 10 s and the last 5 s before C2 and C3; optional spoken announcements using the device's speech synthesis; the screen is kept on with the Screen Wake Lock API where available; off by default, offline, same limits as the alarm); (2) a **school worksheet “camera obscura”** (pinhole projection: materials, steps, questions, ISO 12312-2 warning, Sun-image-size calculator, predicted obscuration, print button); (3) **validation against public reference values**, with the observed errors (2–11 s on local contacts) documented in [docs/VALIDARE-REFERINTE.md](docs/VALIDARE-REFERINTE.md) (Romanian). New texts exist in all 8 languages (fr/it/es/pt/de/hu are AI-assisted and not natively verified).
 
 **New in 2.2.0:** a **“Shadow on map”** button in the button row plays a 30 s film (≈ 3 h 23 min of real time) of the Moon's total shadow (umbra) crossing the Leaflet map: centre and a 72-point outline computed in the app from the Besselian elements on the WGS84 ellipsoid (no terrain; no penumbra). Started only by you; pause/play, a keyboard slider for the UTC time, and a close button; the limits are written in the page. Tested against the kit's own central line (≤ 1 km) and the band width.
 

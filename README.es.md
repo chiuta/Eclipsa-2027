@@ -100,7 +100,7 @@ fff-kit 1.1.2: PBKDF2 con 600.000 iteraciones, protección anti-clickjacking.
 
 ## Licencia
 
-Licencia: MIT — véase el archivo `LICENSE`. Incluye Leaflet 1.9.4 (BSD-2-Clause, © Vladimir Agafonkin) y datos de Natural Earth (dominio público).
+Licencia: Apache-2.0 — véase el archivo `LICENSE`. Incluye Leaflet 1.9.4 (BSD-2-Clause, © Vladimir Agafonkin) y datos de Natural Earth (dominio público).
 
 ## Autor
 

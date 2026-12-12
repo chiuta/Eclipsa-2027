@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "eclipsa-2027",
   "name": "Eclipsa Totală de Soare · 2 august 2027",
-  "version": "2.4.4",
-  "updated": "2026-11-30",
-  "description": "Hartă offline a eclipsei totale de Soare din 2 august 2027: banda de totalitate (Spania, Africa de Nord, Peninsula Arabică), durate și acoperirea parțială pe orașe. Valori informative, calculate din elementele Besselian NASA.",
+  "version": "2.4.5",
+  "updated": "2026-12-13",
+  "description": "Hartă offline a eclipsei totale de Soare din 2 august 2027: banda de totalitate, durate și acoperirea parțială pe orașe. Valori informative.",
   "egress": [],
   "permissions": [
     "geolocation",
@@ -18,8 +18,8 @@
   "storageKeys": [
     "eclipsa2027.lang"
   ],
-  "sizeBytes": 1723178,
-  "sha256": "e6fe2678e263d5daa32c68bee4ef6def2162c6ff7dcd13cfd859abc6893c1a64",
+  "sizeBytes": 1724550,
+  "sha256": "a6aeeeda0a1b36707e7c5eaab7cf5bfe2c7bfd19004cc55f77c7bbb0afde2c0c",
   "csp": {
     "present": true,
     "directives": {

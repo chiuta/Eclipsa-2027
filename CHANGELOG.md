@@ -1,5 +1,10 @@
 # Jurnal de modificări — Eclipsa-2027
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Accesibilitate: în modul cu culori forțate (Windows High Contrast) avertismentele panoului (de ex. marginea benzii de totalitate) au chenar dublu gros și text îngroșat, nu doar altă culoare de chenar; inel de focalizare vizibil.
+- Teste: `tests/forced-colors.test.mjs`.
+
 ## 2.4.5 — 2026-12-13
 
 - SEO: `<title>` și descrierea mutate la începutul `<head>` (erau după sute de KB de cod), descriere scurtată la sub 160 de caractere; adăugate `canonical`, Open Graph/Twitter cu imagine, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`

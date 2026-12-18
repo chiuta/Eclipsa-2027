@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "eclipsa-2027",
+  "slug": "Eclipsa-2027",
   "name": "Eclipsa Totală de Soare · 2 august 2027",
   "version": "2.4.5",
   "updated": "2026-12-13",
@@ -18,8 +18,8 @@
   "storageKeys": [
     "eclipsa2027.lang"
   ],
-  "sizeBytes": 1757267,
-  "sha256": "cf03149a0895ef88c430882fdb6ede1493f4c6a7a6e4a012a4cadc5f0f216990",
+  "sizeBytes": 1757281,
+  "sha256": "f05013c62bf94e3f57d5a389ad58c6878e064d3861ef330bb559607933eb65a2",
   "csp": {
     "present": true,
     "directives": {
@@ -100,7 +100,7 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 49,
+      "perf": 27,
       "a11y": 96,
       "bp": 100,
       "seo": 92

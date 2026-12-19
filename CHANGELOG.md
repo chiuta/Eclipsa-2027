@@ -1,5 +1,10 @@
 # Jurnal de modificări — Eclipsa-2027
 
+## Nepublicat
+
+- Accesibilitate (WCAG 2.5.8, ținte tactile ≥ 24 px; Lighthouse a11y 96 → 100): la zoom mic, markerele apropiate (Cádiz–Tarifa / Gibraltar / Tanger, Luxor / punctul de durată maximă, Jeddah / Mecca) se suprapuneau, iar ținta unuia o acoperea pe a celuilalt. Acum cele care s-ar suprapune se înlocuiesc cu un marcaj-număr (buton cu nume accesibil în cele 8 limbi, ex. „3 locuri apropiate: Cádiz–Tarifa, Gibraltar, Tanger”) care apropie harta spre ele, cu clic, Enter sau Spațiu; după zoom cu tastatura, focusul trece pe primul loc dezvăluit. Pozițiile reale ale orașelor nu se schimbă, iar la zoom ≥ 7 toate marcajele apar individual, ca înainte.
+- Marcajul „La locul tău” are acum ținta de 24 px (cercul vizibil rămâne la fel) și e centrat exact pe loc.
+
 ## 2.4.5 — 2026-12-13
 
 - SEO: `<title>` și descrierea mutate la începutul `<head>` (erau după sute de KB de cod), descriere scurtată la sub 160 de caractere; adăugate `canonical`, Open Graph/Twitter cu imagine, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`

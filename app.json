@@ -18,13 +18,13 @@
   "storageKeys": [
     "eclipsa2027.lang"
   ],
-  "sizeBytes": 1761246,
-  "sha256": "29a3523baf7bf99c59aa6d4430fa2f3209bde015af67a6ff5c07e84b9ef77e4f",
+  "sizeBytes": 1763684,
+  "sha256": "94b847e1997452b3444e2d3a0ebd63492aa8305cffba224f6f9fb3a3c1ae4204",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×13",
+      "script-src": "sha256×14",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "'none'",

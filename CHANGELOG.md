@@ -1,5 +1,9 @@
 # Jurnal de modificări — Eclipsa-2027
 
+## 2.5.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## Nepublicat
 
 - Accesibilitate (WCAG 2.5.8, ținte tactile ≥ 24 px; Lighthouse a11y 96 → 100): la zoom mic, markerele apropiate (Cádiz–Tarifa / Gibraltar / Tanger, Luxor / punctul de durată maximă, Jeddah / Mecca) se suprapuneau, iar ținta unuia o acoperea pe a celuilalt. Acum cele care s-ar suprapune se înlocuiesc cu un marcaj-număr (buton cu nume accesibil în cele 8 limbi, ex. „3 locuri apropiate: Cádiz–Tarifa, Gibraltar, Tanger”) care apropie harta spre ele, cu clic, Enter sau Spațiu; după zoom cu tastatura, focusul trece pe primul loc dezvăluit. Pozițiile reale ale orașelor nu se schimbă, iar la zoom ≥ 7 toate marcajele apar individual, ca înainte.
